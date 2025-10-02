@@ -41,6 +41,22 @@ void preorder(BinaryTreeNode* root) {
     preorder(root->right);
 }
 
+void levelorder(BinaryTreeNode* root) {
+    if (root == nullptr) {
+        return;
+    }
+    queue<BinaryTreeNode*> q;
+    q.push(root);
+
+    while (!q.empty()) {
+        BinaryTreeNode* current = q.front();
+        q.pop();
+        cout << current->data << " ";
+
+        if (current->left) { q.push(current->left);}
+        if (current->right) { q.push(current->right);}
+    }
+}
 
 int main(){
     // Build demo tree:
