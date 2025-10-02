@@ -23,6 +23,16 @@ void inorder(BinaryTreeNode* root) {
     inorder(root->right);
 }
 
+void postorder(BinaryTreeNode* root) {
+    if (root == nullptr){
+        return;
+    }
+    postorder(root->left);
+    postorder(root->right);
+    cout << root->data << " ";
+}
+
+
 int main(){
     // Build demo tree:
     //         A
