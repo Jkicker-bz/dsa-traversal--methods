@@ -79,5 +79,24 @@ int main(){
     root->left->right = new BinaryTreeNode("E");
     root->right->left = new BinaryTreeNode("F");
 
+    cout << "In-order:   ";
+    inorder(root);
+    cout << "\n";
+
+    cout << "Pre-order:  ";
+    preorder(root);
+    cout << "\n";
+
+    cout << "Post-order: ";
+    postorder(root);
+    cout << "\n";
+
+    cout << "Level-order: ";
+    levelorder(root);
+    cout << "\n";
+
+    // Always free dynamically allocated memory
+    freeTree(root);
+
 return 0;
 }
