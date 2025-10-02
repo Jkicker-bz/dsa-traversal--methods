@@ -32,6 +32,15 @@ void postorder(BinaryTreeNode* root) {
     cout << root->data << " ";
 }
 
+void preorder(BinaryTreeNode* root) {
+    if (root == nullptr){
+        return;
+    }
+    cout << root->data << " ";
+    preorder(root->left);
+    preorder(root->right);
+}
+
 
 int main(){
     // Build demo tree:
